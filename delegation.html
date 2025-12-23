@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Делегирование полномочий. Централизация | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-delegation.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="approaches-principles.html">Подходы</a></li>
+                <li><a href="functions.html">Функции</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>Делегирование полномочий. Централизация</h1>
+                <p class="page-subtitle">Баланс власти и эффективное распределение ответственности</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-text">
+                    <p>Делегирование полномочий — это передача части полномочий и ответственности от руководителя подчиненным. Централизация и децентрализация определяют степень концентрации власти на верхних уровнях управления. Нахождение оптимального баланса критично для эффективности организации.</p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?abstract,balance,power,business" alt="Делегирование и централизация">
+                </div>
+            </section>
+
+            <section class="balance-simulator-section">
+                <h2>Симулятор баланса власти</h2>
+                <p class="section-intro">Используйте ползунки для настройки параметров управления и увидите, как меняется тип управления</p>
+                
+                <div class="simulator-container">
+                    <div class="simulator-controls">
+                        <div class="slider-group">
+                            <label for="centralizationSlider">
+                                <span>Централизация</span>
+                                <span id="centralizationValue">50%</span>
+                            </label>
+                            <input type="range" id="centralizationSlider" min="0" max="100" value="50" class="slider">
+                            <div class="slider-labels">
+                                <span>Децентрализация</span>
+                                <span>Централизация</span>
+                            </div>
+                        </div>
+
+                        <div class="slider-group">
+                            <label for="trustSlider">
+                                <span>Доверие к сотрудникам</span>
+                                <span id="trustValue">50%</span>
+                            </label>
+                            <input type="range" id="trustSlider" min="0" max="100" value="50" class="slider">
+                            <div class="slider-labels">
+                                <span>Контроль</span>
+                                <span>Доверие</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="simulator-result" id="simulatorResult">
+                        <div class="result-type" id="resultType">
+                            <h3>Сбалансированное управление</h3>
+                        </div>
+                        <div class="result-description" id="resultDescription">
+                            <p>Оптимальный баланс между централизацией и децентрализацией, контролем и доверием.</p>
+                        </div>
+                        <div class="result-features" id="resultFeatures">
+                            <h4>Характеристики:</h4>
+                            <ul id="featuresList">
+                                <li>Умеренная централизация решений</li>
+                                <li>Баланс контроля и доверия</li>
+                                <li>Эффективная координация</li>
+                            </ul>
+                        </div>
+                        <div class="result-consequences" id="resultConsequences">
+                            <h4>Последствия:</h4>
+                            <ul id="consequencesList">
+                                <li>Стабильная работа организации</li>
+                                <li>Умеренная скорость принятия решений</li>
+                                <li>Средний уровень инициативы сотрудников</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="delegation-principles-section">
+                <h2>Принципы эффективного делегирования</h2>
+                <div class="principles-list" id="principlesList">
+                    <!-- Принципы будут созданы через JavaScript -->
+                </div>
+            </section>
+
+            <section class="delegation-content-section">
+                <h2>Концепции делегирования и централизации</h2>
+                
+                <div class="concepts-grid">
+                    <article class="concept-card">
+                        <h3>Делегирование полномочий</h3>
+                        <p>Передача части полномочий и ответственности от руководителя подчиненным для повышения эффективности управления.</p>
+                        <ul>
+                            <li>Передача полномочий, но не ответственности</li>
+                            <li>Четкое определение задач</li>
+                            <li>Контроль выполнения</li>
+                            <li>Обратная связь</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-delegation">Подробнее</button>
+                    </article>
+
+                    <article class="concept-card">
+                        <h3>Централизация</h3>
+                        <p>Концентрация полномочий принятия решений на верхних уровнях управления организацией.</p>
+                        <ul>
+                            <li>Единообразие решений</li>
+                            <li>Быстрая координация</li>
+                            <li>Контроль ресурсов</li>
+                            <li>Медленное принятие решений</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-centralization">Подробнее</button>
+                    </article>
+
+                    <article class="concept-card">
+                        <h3>Децентрализация</h3>
+                        <p>Распределение полномочий принятия решений по уровням управления, передача власти на нижние уровни.</p>
+                        <ul>
+                            <li>Быстрое принятие решений</li>
+                            <li>Развитие инициативы</li>
+                            <li>Мотивация сотрудников</li>
+                            <li>Сложность координации</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-decentralization">Подробнее</button>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-delegation" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Делегирование полномочий</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Процесс делегирования:</strong></p>
+                <ol>
+                    <li>Определение задач для делегирования</li>
+                    <li>Выбор подходящего исполнителя</li>
+                    <li>Передача полномочий и ресурсов</li>
+                    <li>Постановка целей и критериев успеха</li>
+                    <li>Контроль выполнения</li>
+                    <li>Обратная связь и оценка</li>
+                </ol>
+                <p><strong>Что можно делегировать:</strong></p>
+                <ul>
+                    <li>Рутинные задачи</li>
+                    <li>Специализированные задачи</li>
+                    <li>Подготовительная работа</li>
+                </ul>
+                <p><strong>Что нельзя делегировать:</strong></p>
+                <ul>
+                    <li>Стратегические решения</li>
+                    <li>Управление персоналом (критические вопросы)</li>
+                    <li>Конфиденциальная информация</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-centralization" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Централизация</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Преимущества:</strong></p>
+                <ul>
+                    <li>Единообразие политики и решений</li>
+                    <li>Эффективное использование ресурсов</li>
+                    <li>Сильный контроль</li>
+                    <li>Быстрая координация</li>
+                </ul>
+                <p><strong>Недостатки:</strong></p>
+                <ul>
+                    <li>Медленное принятие решений</li>
+                    <li>Перегрузка высшего руководства</li>
+                    <li>Снижение инициативы сотрудников</li>
+                    <li>Слабая мотивация</li>
+                </ul>
+                <p><strong>Применение:</strong> Кризисные ситуации, необходимость единообразия, контроль критических ресурсов.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-decentralization" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Децентрализация</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Преимущества:</strong></p>
+                <ul>
+                    <li>Быстрое принятие решений</li>
+                    <li>Развитие инициативы и ответственности</li>
+                    <li>Мотивация сотрудников</li>
+                    <li>Разгрузка высшего руководства</li>
+                </ul>
+                <p><strong>Недостатки:</strong></p>
+                <ul>
+                    <li>Сложность координации</li>
+                    <li>Риск несогласованности</li>
+                    <li>Дублирование функций</li>
+                    <li>Сложность контроля</li>
+                </ul>
+                <p><strong>Применение:</strong> Крупные организации, разнообразие продуктов/рынков, необходимость быстрой реакции.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-delegation.js"></script>
+</body>
+</html>
+

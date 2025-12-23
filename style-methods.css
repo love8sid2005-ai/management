@@ -1,0 +1,262 @@
+/* ============================================
+   СТИЛИ ДЛЯ СТРАНИЦЫ МЕТОДОВ
+   ============================================ */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-text-gray);
+    margin-top: 1rem;
+    font-weight: 300;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+/* ============================================
+   МАТРИЦА МЕТОДОВ
+   ============================================ */
+
+.matrix-section {
+    margin-bottom: 4rem;
+}
+
+.section-intro {
+    text-align: center;
+    color: var(--color-text-gray);
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.methods-matrix {
+    display: grid;
+    grid-template-columns: 150px repeat(3, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+    background: var(--color-charcoal);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.matrix-header {
+    background: var(--color-dark);
+    border: 2px solid var(--color-gold);
+    border-radius: 4px;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.matrix-cell {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 4px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.matrix-cell::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.matrix-cell:hover::before {
+    left: 100%;
+}
+
+.matrix-cell:hover {
+    border-color: var(--color-gold);
+    background: rgba(255, 215, 0, 0.05);
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+}
+
+.matrix-cell.active {
+    border-color: var(--color-gold-light);
+    background: rgba(255, 215, 0, 0.1);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+.matrix-cell-title {
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.matrix-cell-count {
+    font-size: 0.85rem;
+    color: var(--color-text-gray);
+    margin-top: 0.5rem;
+}
+
+.matrix-cell-methods {
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+    margin-top: 0.5rem;
+    line-height: 1.4;
+    opacity: 0.8;
+}
+
+/* ============================================
+   КАТЕГОРИИ МЕТОДОВ
+   ============================================ */
+
+.methods-categories-section {
+    margin-bottom: 4rem;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.category-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2.5rem;
+    transition: all 0.3s ease;
+}
+
+.category-card:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.category-card h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.category-card p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.category-card ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    color: var(--color-text-gray);
+}
+
+.category-card li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   МОДАЛЬНОЕ ОКНО ДЕТАЛЕЙ МЕТОДА
+   ============================================ */
+
+.method-detail-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.method-detail-item {
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    background: var(--color-dark);
+    border-left: 3px solid var(--color-gold);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.method-detail-item:hover {
+    background: rgba(255, 215, 0, 0.05);
+    transform: translateX(5px);
+}
+
+.method-detail-item h4 {
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.method-detail-item p {
+    color: var(--color-text-light);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .methods-matrix {
+        grid-template-columns: 100px repeat(3, 1fr);
+        gap: 0.5rem;
+        padding: 1rem;
+    }
+    
+    .matrix-cell {
+        padding: 1rem;
+        min-height: 100px;
+    }
+    
+    .matrix-cell-title {
+        font-size: 0.85rem;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

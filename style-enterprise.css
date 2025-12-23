@@ -1,0 +1,333 @@
+/* ============================================
+   СТИЛИ ДЛЯ СТРАНИЦЫ ПРЕДПРИЯТИЙ
+   ============================================ */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-text-gray);
+    margin-top: 1rem;
+    font-weight: 300;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+/* ============================================
+   ОПРЕДЕЛИТЕЛЬ ФОРМЫ
+   ============================================ */
+
+.determinator-section {
+    margin-bottom: 4rem;
+}
+
+.section-intro {
+    text-align: center;
+    color: var(--color-text-gray);
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.determinator-container {
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 3rem;
+    margin: 2rem 0;
+}
+
+.question-step {
+    min-height: 300px;
+}
+
+.question-title {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    color: var(--color-gold);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.question-options {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.question-option {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.question-option:hover {
+    border-color: var(--color-gold);
+    background: rgba(255, 215, 0, 0.05);
+    transform: translateX(5px);
+}
+
+.question-option input[type="radio"] {
+    margin-right: 1rem;
+    accent-color: var(--color-gold);
+}
+
+.question-option label {
+    cursor: pointer;
+    color: var(--color-text-light);
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.question-progress {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--color-text-gray);
+    font-size: 0.9rem;
+}
+
+/* Результат определителя */
+.determinator-result {
+    text-align: center;
+    padding: 2rem;
+    background: var(--color-dark);
+    border: 2px solid var(--color-gold);
+    border-radius: 8px;
+    animation: fadeInUp 0.6s ease;
+}
+
+.result-title {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+}
+
+.result-description {
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.result-features {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    background: rgba(255, 215, 0, 0.05);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 3px solid var(--color-gold);
+}
+
+.result-features h4 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+}
+
+.result-features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.result-features li {
+    padding: 0.5rem 0;
+    color: var(--color-text-light);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.result-features li:last-child {
+    border-bottom: none;
+}
+
+.determinator-controls {
+    text-align: center;
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+/* ============================================
+   КАТЕГОРИИ ОПФ
+   ============================================ */
+
+.opf-categories-section {
+    margin-bottom: 4rem;
+}
+
+.opf-tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.opf-tab {
+    background: transparent;
+    border: none;
+    padding: 1rem 2rem;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    color: var(--color-text-gray);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.opf-tab:hover {
+    color: var(--color-gold);
+}
+
+.opf-tab.active {
+    color: var(--color-gold);
+    border-bottom-color: var(--color-gold);
+}
+
+.opf-tab-content {
+    display: none;
+}
+
+.opf-tab-content.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+.opf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.opf-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.opf-card:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.opf-card h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.opf-card p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.opf-card ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    color: var(--color-text-gray);
+}
+
+.opf-card li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   СРАВНИТЕЛЬНАЯ ТАБЛИЦА
+   ============================================ */
+
+.comparison-table {
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+.comparison-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.comparison-table th {
+    background: var(--color-dark);
+    color: var(--color-gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.comparison-table tr:hover {
+    background: rgba(255, 215, 0, 0.05);
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .determinator-container {
+        padding: 2rem 1rem;
+    }
+    
+    .question-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .opf-tabs {
+        flex-direction: column;
+    }
+    
+    .opf-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .determinator-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+

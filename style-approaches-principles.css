@@ -1,0 +1,361 @@
+/* ============================================
+   СТИЛИ ДЛЯ СТРАНИЦЫ ПОДХОДОВ И ПРИНЦИПОВ
+   ============================================ */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-text-gray);
+    margin-top: 1rem;
+    font-weight: 300;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+/* ============================================
+   ИНТЕРАКТИВНАЯ СХЕМА
+   ============================================ */
+
+.interactive-scheme-section {
+    margin-bottom: 4rem;
+    padding: 3rem 0;
+}
+
+.section-intro {
+    text-align: center;
+    color: var(--color-text-gray);
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.scheme-container {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    min-height: 500px;
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    margin: 2rem 0;
+}
+
+.scheme-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 300px;
+    background: var(--color-dark);
+    border: 3px solid var(--color-gold);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.3);
+}
+
+.scheme-center.active {
+    border-color: var(--color-gold-light);
+    box-shadow: 0 0 60px rgba(255, 215, 0, 0.6);
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.center-title {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+.principles-list {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.principles-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+.principles-list::-webkit-scrollbar-thumb {
+    background: var(--color-gold);
+    border-radius: 2px;
+}
+
+.principle-highlight {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    margin: 0.3rem 0;
+    padding: 0.3rem;
+    background: rgba(255, 215, 0, 0.1);
+    border-radius: 4px;
+    animation: fadeIn 0.3s ease;
+}
+
+.approach-node {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    background: var(--color-dark);
+    border: 3px solid rgba(212, 175, 55, 0.5);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 5;
+}
+
+.approach-node:hover,
+.approach-node.active {
+    border-color: var(--color-gold);
+    background: rgba(255, 215, 0, 0.1);
+    transform: scale(1.15);
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
+    z-index: 20;
+}
+
+.approach-icon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.approach-node:hover .approach-icon,
+.approach-node.active .approach-icon {
+    filter: grayscale(0%);
+}
+
+.approach-title {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    color: var(--color-gold);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Позиционирование узлов */
+.approach-behavioral {
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.approach-behavioral:hover,
+.approach-behavioral.active {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.approach-systemic {
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+}
+
+.approach-systemic:hover,
+.approach-systemic.active {
+    transform: translateY(-50%) scale(1.15);
+}
+
+.approach-process {
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.approach-process:hover,
+.approach-process.active {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.approach-situational {
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+
+.approach-situational:hover,
+.approach-situational.active {
+    transform: translateY(-50%) scale(1.15);
+}
+
+/* Соединительные линии */
+.connection-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.connection-line svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* ============================================
+   ДЕТАЛЬНОЕ ОПИСАНИЕ ПОДХОДОВ
+   ============================================ */
+
+.approaches-detail-section {
+    margin-bottom: 4rem;
+}
+
+.approaches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.approach-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.approach-card:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.approach-card h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.approach-card p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.approach-card ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    color: var(--color-text-gray);
+}
+
+.approach-card li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   ПРИНЦИПЫ
+   ============================================ */
+
+.principles-section {
+    margin-bottom: 4rem;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.principle-item {
+    background: var(--color-dark);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.principle-item:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.2);
+    transform: translateX(5px);
+}
+
+.principle-item h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.principle-item p {
+    color: var(--color-text-light);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .scheme-container {
+        height: 500px;
+    }
+    
+    .scheme-center {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .approach-node {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .approach-icon {
+        font-size: 2rem;
+    }
+    
+    .approach-title {
+        font-size: 0.9rem;
+    }
+    
+    .approaches-grid,
+    .principles-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Функции менеджмента | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-functions.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="approaches-principles.html">Подходы</a></li>
+                <li><a href="methods.html">Методы</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>Функции менеджмента</h1>
+                <p class="page-subtitle">Цикл управления: Планирование, Организация, Мотивация, Контроль</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?abstract,cycle,process,business" alt="Функции менеджмента">
+                </div>
+                <div class="intro-text">
+                    <p>Функции менеджмента представляют собой взаимосвязанный цикл управленческой деятельности. Каждая функция является частью единого процесса управления и тесно связана с другими функциями, образуя непрерывный цикл PDCA (Plan-Do-Check-Act).</p>
+                </div>
+            </section>
+
+            <section class="cycle-section">
+                <h2>Цикл менеджмента (PDCA)</h2>
+                <p class="section-intro">Нажмите кнопку "Запустить цикл", чтобы увидеть анимацию процесса управления</p>
+                
+                <div class="cycle-container" id="cycleContainer">
+                    <div class="cycle-stage cycle-plan" data-stage="plan">
+                        <div class="stage-icon">📋</div>
+                        <div class="stage-title">Планирование</div>
+                        <div class="stage-description" id="stagePlan">Определение целей и путей их достижения</div>
+                    </div>
+                    
+                    <div class="cycle-stage cycle-do" data-stage="do">
+                        <div class="stage-icon">⚙️</div>
+                        <div class="stage-title">Организация</div>
+                        <div class="stage-description" id="stageDo">Создание структуры и распределение ресурсов</div>
+                    </div>
+                    
+                    <div class="cycle-stage cycle-check" data-stage="check">
+                        <div class="stage-icon">📊</div>
+                        <div class="stage-title">Контроль</div>
+                        <div class="stage-description" id="stageCheck">Проверка выполнения и анализ результатов</div>
+                    </div>
+                    
+                    <div class="cycle-stage cycle-act" data-stage="act">
+                        <div class="stage-icon">🔄</div>
+                        <div class="stage-title">Корректировка</div>
+                        <div class="stage-description" id="stageAct">Внесение изменений и улучшений</div>
+                    </div>
+                    
+                    <svg class="cycle-arrow" id="cycleArrow">
+                        <!-- Стрелки будут нарисованы через JavaScript -->
+                    </svg>
+                </div>
+                
+                <div class="cycle-controls">
+                    <button class="btn" id="startCycle">Запустить цикл</button>
+                    <button class="btn btn-secondary" id="resetCycle">Сбросить</button>
+                </div>
+                
+                <div class="cycle-info" id="cycleInfo">
+                    <p>Нажмите "Запустить цикл" для начала анимации</p>
+                </div>
+            </section>
+
+            <section class="functions-detail-section">
+                <h2>Детальное описание функций</h2>
+                
+                <div class="functions-grid">
+                    <article class="function-card" data-function="planning">
+                        <h3>Планирование</h3>
+                        <p>Процесс определения целей организации и выбора способов их достижения. Включает стратегическое, тактическое и оперативное планирование.</p>
+                        <div class="function-tools">
+                            <strong>Инструменты:</strong> SWOT-анализ, бюджетирование, прогнозирование, целеполагание (SMART)
+                        </div>
+                        <button class="btn" data-modal="modal-planning">Подробнее</button>
+                    </article>
+
+                    <article class="function-card" data-function="organizing">
+                        <h3>Организация</h3>
+                        <p>Создание структуры организации, распределение полномочий и ответственности, координация деятельности подразделений.</p>
+                        <div class="function-tools">
+                            <strong>Инструменты:</strong> Организационная структура, делегирование, координация, регламентация
+                        </div>
+                        <button class="btn" data-modal="modal-organizing">Подробнее</button>
+                    </article>
+
+                    <article class="function-card" data-function="motivating">
+                        <h3>Мотивация</h3>
+                        <p>Стимулирование деятельности сотрудников для достижения целей организации через удовлетворение их потребностей.</p>
+                        <div class="function-tools">
+                            <strong>Инструменты:</strong> Материальное и нематериальное стимулирование, развитие, признание
+                        </div>
+                        <button class="btn" data-modal="modal-motivating">Подробнее</button>
+                    </article>
+
+                    <article class="function-card" data-function="controlling">
+                        <h3>Контроль</h3>
+                        <p>Проверка выполнения планов, выявление отклонений и принятие корректирующих мер для достижения целей.</p>
+                        <div class="function-tools">
+                            <strong>Инструменты:</strong> KPI, отчетность, аудит, обратная связь
+                        </div>
+                        <button class="btn" data-modal="modal-controlling">Подробнее</button>
+                    </article>
+                </div>
+            </section>
+
+            <section class="functions-relationship-section">
+                <h2>Взаимосвязь функций</h2>
+                <p>Все функции менеджмента взаимосвязаны и образуют единый процесс управления. Результаты контроля используются для корректировки планов, что запускает новый цикл управления.</p>
+                <button class="btn" data-modal="modal-relationship">Подробнее о связи функций</button>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-planning" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Планирование</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды планирования:</strong></p>
+                <ul>
+                    <li><strong>Стратегическое</strong> — долгосрочное (3-5 лет), определение общих целей</li>
+                    <li><strong>Тактическое</strong> — среднесрочное (1-2 года), реализация стратегии</li>
+                    <li><strong>Оперативное</strong> — краткосрочное (месяц, квартал), текущая деятельность</li>
+                </ul>
+                <p><strong>Процесс планирования:</strong></p>
+                <ol>
+                    <li>Анализ ситуации (внутренней и внешней среды)</li>
+                    <li>Определение целей (SMART)</li>
+                    <li>Разработка альтернатив</li>
+                    <li>Выбор оптимального варианта</li>
+                    <li>Детализация плана</li>
+                    <li>Контроль выполнения</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-organizing" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Организация</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Элементы организации:</strong></p>
+                <ul>
+                    <li>Создание организационной структуры</li>
+                    <li>Распределение полномочий и ответственности</li>
+                    <li>Делегирование задач</li>
+                    <li>Координация деятельности подразделений</li>
+                    <li>Регламентация процессов</li>
+                </ul>
+                <p><strong>Принципы организации:</strong></p>
+                <ul>
+                    <li>Единоначалие</li>
+                    <li>Соответствие полномочий и ответственности</li>
+                    <li>Оптимальное количество уровней управления</li>
+                    <li>Гибкость структуры</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-motivating" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Мотивация</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Теории мотивации:</strong></p>
+                <ul>
+                    <li><strong>Маслоу</strong> — иерархия потребностей</li>
+                    <li><strong>Герцберг</strong> — двухфакторная теория (гигиенические и мотивирующие факторы)</li>
+                    <li><strong>МакГрегор</strong> — теория X и Y</li>
+                    <li><strong>Оучи</strong> — теория Z (японский подход)</li>
+                </ul>
+                <p><strong>Методы мотивации:</strong></p>
+                <ul>
+                    <li>Материальные: зарплата, премии, бонусы, опционы</li>
+                    <li>Нематериальные: признание, карьерный рост, обучение, интересная работа</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-controlling" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Контроль</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды контроля:</strong></p>
+                <ul>
+                    <li><strong>Предварительный</strong> — до начала деятельности</li>
+                    <li><strong>Текущий</strong> — в процессе выполнения</li>
+                    <li><strong>Итоговый</strong> — после завершения</li>
+                </ul>
+                <p><strong>Процесс контроля:</strong></p>
+                <ol>
+                    <li>Установление стандартов</li>
+                    <li>Измерение фактических результатов</li>
+                    <li>Сравнение с планом</li>
+                    <li>Выявление отклонений</li>
+                    <li>Принятие корректирующих мер</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-relationship" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Взаимосвязь общих и конкретных функций</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Общие функции менеджмента</strong> (планирование, организация, мотивация, контроль) применяются ко всем <strong>конкретным функциям</strong> организации:</p>
+                <ul>
+                    <li>Управление производством</li>
+                    <li>Управление маркетингом</li>
+                    <li>Управление финансами</li>
+                    <li>Управление персоналом</li>
+                    <li>Управление инновациями</li>
+                </ul>
+                <p>Например, для функции "Управление маркетингом" применяются:</p>
+                <ul>
+                    <li><strong>Планирование</strong> — маркетинговая стратегия, бюджет на рекламу</li>
+                    <li><strong>Организация</strong> — структура отдела маркетинга, распределение задач</li>
+                    <li><strong>Мотивация</strong> — стимулирование сотрудников отдела</li>
+                    <li><strong>Контроль</strong> — анализ эффективности рекламных кампаний, KPI</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-functions.js"></script>
+</body>
+</html>
+

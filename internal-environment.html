@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Внутренняя среда и Структура управления | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-internal-environment.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="approaches-principles.html">Подходы</a></li>
+                <li><a href="functions.html">Функции</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>Внутренняя среда и Структура управления</h1>
+                <p class="page-subtitle">Элементы внутренней среды и типы организационных структур</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-text">
+                    <p>Внутренняя среда организации включает все элементы, которые находятся внутри организации и влияют на ее деятельность. Организационная структура определяет распределение полномочий, ответственности и связей между подразделениями.</p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?abstract,structure,organization,business" alt="Структура управления">
+                </div>
+            </section>
+
+            <section class="structure-generator-section">
+                <h2>Генератор организационной структуры</h2>
+                <p class="section-intro">Выберите тип структуры и настройте параметры для генерации схемы</p>
+                
+                <div class="generator-container">
+                    <div class="generator-controls">
+                        <div class="control-group">
+                            <label>Тип структуры:</label>
+                            <select id="structureType" class="control-select">
+                                <option value="linear">Линейная</option>
+                                <option value="functional">Функциональная</option>
+                                <option value="divisional">Дивизиональная</option>
+                                <option value="matrix">Матричная</option>
+                            </select>
+                        </div>
+                        
+                        <div class="control-group">
+                            <label>Количество уровней:</label>
+                            <input type="number" id="levelsCount" class="control-input" min="2" max="5" value="3">
+                        </div>
+                        
+                        <div class="control-group">
+                            <label>Название организации:</label>
+                            <input type="text" id="orgName" class="control-input" value="Организация" placeholder="Введите название">
+                        </div>
+                        
+                        <button class="btn" id="generateStructure">Сгенерировать структуру</button>
+                    </div>
+                    
+                    <div class="structure-display" id="structureDisplay">
+                        <p class="structure-placeholder">Нажмите "Сгенерировать структуру" для создания схемы</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="environment-elements-section">
+                <h2>Элементы внутренней среды</h2>
+                
+                <div class="elements-grid">
+                    <article class="element-card" data-element="personnel">
+                        <h3>Персонал</h3>
+                        <p>Люди, работающие в организации, их знания, навыки, мотивация и культура.</p>
+                        <button class="btn" data-modal="modal-personnel">Подробнее</button>
+                    </article>
+
+                    <article class="element-card" data-element="technology">
+                        <h3>Технологии</h3>
+                        <p>Оборудование, методы производства, информационные системы и процессы.</p>
+                        <button class="btn" data-modal="modal-technology">Подробнее</button>
+                    </article>
+
+                    <article class="element-card" data-element="structure">
+                        <h3>Организационная структура</h3>
+                        <p>Схема распределения полномочий, ответственности и связей между подразделениями.</p>
+                        <button class="btn" data-modal="modal-structure">Подробнее</button>
+                    </article>
+
+                    <article class="element-card" data-element="culture">
+                        <h3>Организационная культура</h3>
+                        <p>Ценности, нормы, традиции и способы взаимодействия в организации.</p>
+                        <button class="btn" data-modal="modal-culture">Подробнее</button>
+                    </article>
+
+                    <article class="element-card" data-element="resources">
+                        <h3>Ресурсы</h3>
+                        <p>Финансовые, материальные, информационные и временные ресурсы организации.</p>
+                        <button class="btn" data-modal="modal-resources">Подробнее</button>
+                    </article>
+
+                    <article class="element-card" data-element="goals">
+                        <h3>Цели и задачи</h3>
+                        <p>Стратегические, тактические и оперативные цели организации.</p>
+                        <button class="btn" data-modal="modal-goals">Подробнее</button>
+                    </article>
+                </div>
+            </section>
+
+            <section class="structure-types-section">
+                <h2>Типы организационных структур</h2>
+                
+                <div class="structure-types-grid">
+                    <article class="structure-type-card">
+                        <h3>Линейная структура</h3>
+                        <p>Простая иерархическая структура с прямым подчинением. Каждый подчиненный имеет одного начальника.</p>
+                        <ul>
+                            <li>Простота управления</li>
+                            <li>Четкая ответственность</li>
+                            <li>Быстрое принятие решений</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-linear">Подробнее</button>
+                    </article>
+
+                    <article class="structure-type-card">
+                        <h3>Функциональная структура</h3>
+                        <p>Структура, организованная по функциям (производство, маркетинг, финансы и т.д.).</p>
+                        <ul>
+                            <li>Специализация подразделений</li>
+                            <li>Эффективное использование ресурсов</li>
+                            <li>Развитие экспертизы</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-functional">Подробнее</button>
+                    </article>
+
+                    <article class="structure-type-card">
+                        <h3>Дивизиональная структура</h3>
+                        <p>Структура, организованная по продуктам, регионам или клиентам. Каждый дивизион — самостоятельная единица.</p>
+                        <ul>
+                            <li>Фокус на продукте/регионе</li>
+                            <li>Быстрая реакция на изменения</li>
+                            <li>Децентрализация управления</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-divisional">Подробнее</button>
+                    </article>
+
+                    <article class="structure-type-card">
+                        <h3>Матричная структура</h3>
+                        <p>Комбинированная структура, сочетающая функциональный и проектный принципы организации.</p>
+                        <ul>
+                            <li>Гибкость и адаптивность</li>
+                            <li>Эффективное использование ресурсов</li>
+                            <li>Сложность управления</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-matrix">Подробнее</button>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-personnel" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Персонал</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Компоненты:</strong></p>
+                <ul>
+                    <li>Квалификация и компетенции сотрудников</li>
+                    <li>Мотивация и вовлеченность</li>
+                    <li>Организационная культура</li>
+                    <li>Коммуникации и взаимодействие</li>
+                    <li>Развитие и обучение</li>
+                </ul>
+                <p><strong>Влияние на организацию:</strong></p>
+                <p>Персонал — ключевой ресурс организации. Эффективное управление персоналом напрямую влияет на производительность, качество и инновационность.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-technology" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Технологии</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды технологий:</strong></p>
+                <ul>
+                    <li>Производственные технологии</li>
+                    <li>Информационные технологии</li>
+                    <li>Технологии управления</li>
+                    <li>Инновационные технологии</li>
+                </ul>
+                <p><strong>Влияние:</strong></p>
+                <p>Современные технологии повышают эффективность, снижают затраты, улучшают качество продукции и услуг, открывают новые возможности для развития.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-structure" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Организационная структура</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Элементы структуры:</strong></p>
+                <ul>
+                    <li>Иерархия уровней управления</li>
+                    <li>Распределение полномочий и ответственности</li>
+                    <li>Связи между подразделениями</li>
+                    <li>Механизмы координации</li>
+                </ul>
+                <p><strong>Принципы построения:</strong></p>
+                <ul>
+                    <li>Соответствие целям организации</li>
+                    <li>Оптимальное количество уровней</li>
+                    <li>Гибкость и адаптивность</li>
+                    <li>Эффективность коммуникаций</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-culture" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Организационная культура</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Элементы культуры:</strong></p>
+                <ul>
+                    <li>Ценности и убеждения</li>
+                    <li>Нормы и правила поведения</li>
+                    <li>Традиции и ритуалы</li>
+                    <li>Символы и атрибуты</li>
+                </ul>
+                <p><strong>Влияние:</strong></p>
+                <p>Организационная культура определяет поведение сотрудников, влияет на мотивацию, производительность и способность к изменениям.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-resources" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Ресурсы</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды ресурсов:</strong></p>
+                <ul>
+                    <li>Финансовые — денежные средства, кредиты, инвестиции</li>
+                    <li>Материальные — оборудование, здания, сырье</li>
+                    <li>Информационные — данные, знания, технологии</li>
+                    <li>Временные — время как ограниченный ресурс</li>
+                </ul>
+                <p><strong>Управление ресурсами:</strong></p>
+                <p>Эффективное управление ресурсами включает планирование, распределение, контроль использования и оптимизацию.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-goals" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Цели и задачи</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Уровни целей:</strong></p>
+                <ul>
+                    <li>Стратегические — долгосрочные цели организации</li>
+                    <li>Тактические — среднесрочные цели подразделений</li>
+                    <li>Оперативные — краткосрочные задачи</li>
+                </ul>
+                <p><strong>Принципы постановки целей (SMART):</strong></p>
+                <ul>
+                    <li>Specific — конкретные</li>
+                    <li>Measurable — измеримые</li>
+                    <li>Achievable — достижимые</li>
+                    <li>Relevant — релевантные</li>
+                    <li>Time-bound — ограниченные во времени</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-linear" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Линейная структура</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Характеристики:</strong></p>
+                <ul>
+                    <li>Прямое подчинение по вертикали</li>
+                    <li>Один начальник у каждого подчиненного</li>
+                    <li>Четкая иерархия</li>
+                    <li>Простота управления</li>
+                </ul>
+                <p><strong>Применение:</strong> Малые организации, простые производственные процессы.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-functional" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Функциональная структура</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Характеристики:</strong></p>
+                <ul>
+                    <li>Организация по функциям (производство, маркетинг, финансы)</li>
+                    <li>Специализация подразделений</li>
+                    <li>Двойное подчинение возможно</li>
+                </ul>
+                <p><strong>Применение:</strong> Средние и крупные организации со стабильной средой.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-divisional" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Дивизиональная структура</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Характеристики:</strong></p>
+                <ul>
+                    <li>Организация по продуктам, регионам или клиентам</li>
+                    <li>Самостоятельность дивизионов</li>
+                    <li>Децентрализация управления</li>
+                </ul>
+                <p><strong>Применение:</strong> Крупные организации с разнообразной продукцией или географическим распространением.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-matrix" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Матричная структура</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Характеристики:</strong></p>
+                <ul>
+                    <li>Комбинация функционального и проектного принципов</li>
+                    <li>Двойное подчинение</li>
+                    <li>Высокая гибкость</li>
+                    <li>Сложность координации</li>
+                </ul>
+                <p><strong>Применение:</strong> Организации с проектным типом работы, инновационные компании.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-internal-environment.js"></script>
+</body>
+</html>
+

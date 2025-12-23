@@ -1,0 +1,277 @@
+/* ============================================
+   СТИЛИ ДЛЯ СТРАНИЦЫ ВНУТРЕННЕЙ СРЕДЫ
+   ============================================ */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-text-gray);
+    margin-top: 1rem;
+    font-weight: 300;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+/* ============================================
+   ГЕНЕРАТОР СТРУКТУРЫ
+   ============================================ */
+
+.structure-generator-section {
+    margin-bottom: 4rem;
+}
+
+.section-intro {
+    text-align: center;
+    color: var(--color-text-gray);
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.generator-container {
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 3rem;
+    margin: 2rem 0;
+}
+
+.generator-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.control-group label {
+    color: var(--color-gold);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.control-input,
+.control-select {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 4px;
+    padding: 0.8rem;
+    color: var(--color-text-light);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.control-input:focus,
+.control-select:focus {
+    outline: none;
+    border-color: var(--color-gold);
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.structure-display {
+    min-height: 400px;
+    background: var(--color-dark);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 8px;
+    padding: 2rem;
+    position: relative;
+    overflow: auto;
+}
+
+.structure-placeholder {
+    text-align: center;
+    color: var(--color-text-gray);
+    font-style: italic;
+    padding: 4rem 2rem;
+}
+
+.structure-svg {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.structure-node {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.structure-node:hover {
+    filter: brightness(1.2);
+}
+
+.structure-node rect {
+    fill: var(--color-dark);
+    stroke: var(--color-gold);
+    stroke-width: 2;
+    rx: 4;
+}
+
+.structure-node text {
+    fill: var(--color-gold);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+.structure-node.top-level rect {
+    fill: rgba(255, 215, 0, 0.1);
+    stroke-width: 3;
+}
+
+.structure-connection {
+    stroke: rgba(212, 175, 55, 0.5);
+    stroke-width: 2;
+    fill: none;
+}
+
+/* ============================================
+   ЭЛЕМЕНТЫ ВНУТРЕННЕЙ СРЕДЫ
+   ============================================ */
+
+.environment-elements-section {
+    margin-bottom: 4rem;
+}
+
+.elements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.element-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.element-card:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.element-card h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.element-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+/* ============================================
+   ТИПЫ СТРУКТУР
+   ============================================ */
+
+.structure-types-section {
+    margin-bottom: 4rem;
+}
+
+.structure-types-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.structure-type-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2.5rem;
+    transition: all 0.3s ease;
+}
+
+.structure-type-card:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.structure-type-card h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.structure-type-card p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.structure-type-card ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+    color: var(--color-text-gray);
+}
+
+.structure-type-card li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .generator-controls {
+        grid-template-columns: 1fr;
+    }
+    
+    .elements-grid,
+    .structure-types-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .structure-display {
+        min-height: 300px;
+    }
+}
+

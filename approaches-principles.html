@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подходы и Принципы менеджмента | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-approaches-principles.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="methods.html">Методы</a></li>
+                <li><a href="functions.html">Функции</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>Подходы и Принципы менеджмента</h1>
+                <p class="page-subtitle">Современные методологии управления организацией</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?abstract,business,strategy,gold" alt="Подходы менеджмента">
+                </div>
+                <div class="intro-text">
+                    <p>Современный менеджмент использует различные подходы к управлению, каждый из которых имеет свои принципы и методы применения. Понимание этих подходов позволяет выбрать наиболее эффективную стратегию управления в зависимости от специфики организации и внешних условий.</p>
+                </div>
+            </section>
+
+            <section class="interactive-scheme-section">
+                <h2>Интерактивная схема подходов и принципов</h2>
+                <p class="section-intro">Наведите курсор на подход, чтобы увидеть связанные принципы</p>
+                
+                <div class="scheme-container" id="schemeContainer">
+                    <div class="scheme-center">
+                        <div class="center-title">Принципы менеджмента</div>
+                        <div class="principles-list" id="principlesList">
+                            <!-- Принципы будут показаны при наведении -->
+                        </div>
+                    </div>
+                    
+                    <div class="approach-node approach-behavioral" data-approach="behavioral">
+                        <div class="approach-icon">👥</div>
+                        <div class="approach-title">Поведенческий</div>
+                    </div>
+                    
+                    <div class="approach-node approach-systemic" data-approach="systemic">
+                        <div class="approach-icon">🔗</div>
+                        <div class="approach-title">Системный</div>
+                    </div>
+                    
+                    <div class="approach-node approach-process" data-approach="process">
+                        <div class="approach-icon">⚙️</div>
+                        <div class="approach-title">Процессный</div>
+                    </div>
+                    
+                    <div class="approach-node approach-situational" data-approach="situational">
+                        <div class="approach-icon">🎯</div>
+                        <div class="approach-title">Ситуационный</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="approaches-detail-section">
+                <h2>Детальное описание подходов</h2>
+                
+                <div class="approaches-grid">
+                    <article class="approach-card" data-approach="behavioral">
+                        <h3>Поведенческий подход</h3>
+                        <p>Фокус на человеческом факторе, мотивации, лидерстве и групповой динамике. Основан на понимании того, что эффективность организации зависит от поведения людей.</p>
+                        <ul>
+                            <li>Мотивация сотрудников</li>
+                            <li>Лидерство и стили управления</li>
+                            <li>Коммуникации в организации</li>
+                            <li>Управление конфликтами</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-behavioral">Подробнее</button>
+                    </article>
+
+                    <article class="approach-card" data-approach="systemic">
+                        <h3>Системный подход</h3>
+                        <p>Организация рассматривается как открытая система, взаимодействующая со средой. Все элементы взаимосвязаны и влияют друг на друга.</p>
+                        <ul>
+                            <li>Целостность системы</li>
+                            <li>Взаимосвязь элементов</li>
+                            <li>Взаимодействие со средой</li>
+                            <li>Обратная связь</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-systemic">Подробнее</button>
+                    </article>
+
+                    <article class="approach-card" data-approach="process">
+                        <h3>Процессный подход</h3>
+                        <p>Управление рассматривается как непрерывный процесс взаимосвязанных функций: планирование, организация, мотивация и контроль.</p>
+                        <ul>
+                            <li>Планирование</li>
+                            <li>Организация</li>
+                            <li>Мотивация</li>
+                            <li>Контроль</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-process">Подробнее</button>
+                    </article>
+
+                    <article class="approach-card" data-approach="situational">
+                        <h3>Ситуационный подход</h3>
+                        <p>Нет универсального способа управления. Выбор методов зависит от конкретной ситуации, внешних условий и характеристик организации.</p>
+                        <ul>
+                            <li>Анализ ситуации</li>
+                            <li>Адаптивность</li>
+                            <li>Гибкость управления</li>
+                            <li>Контекстуальность решений</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-situational">Подробнее</button>
+                    </article>
+                </div>
+            </section>
+
+            <section class="principles-section">
+                <h2>Основные принципы менеджмента</h2>
+                <div class="principles-grid">
+                    <div class="principle-item">
+                        <h3>Принцип целенаправленности</h3>
+                        <p>Все действия организации должны быть направлены на достижение поставленных целей.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h3>Принцип иерархичности</h3>
+                        <p>Четкое распределение полномочий и ответственности по уровням управления.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h3>Принцип оптимальности</h3>
+                        <p>Выбор наилучшего варианта решения из возможных альтернатив.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h3>Принцип обратной связи</h3>
+                        <p>Постоянный контроль результатов и корректировка действий на основе полученной информации.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h3>Принцип делегирования</h3>
+                        <p>Передача полномочий и ответственности подчиненным для повышения эффективности.</p>
+                    </div>
+                    <div class="principle-item">
+                        <h3>Принцип мотивации</h3>
+                        <p>Создание условий для заинтересованности сотрудников в достижении целей организации.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-behavioral" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Поведенческий подход</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные принципы:</strong></p>
+                <ul>
+                    <li>Мотивация как ключевой фактор производительности</li>
+                    <li>Лидерство влияет на эффективность команды</li>
+                    <li>Коммуникации определяют качество взаимодействия</li>
+                    <li>Групповая динамика влияет на результаты</li>
+                </ul>
+                <p><strong>Бизнес-кейс:</strong></p>
+                <p>Компания внедрила программу развития лидерских качеств среди менеджеров среднего звена. Результат: повышение удовлетворенности сотрудников на 40%, снижение текучести кадров на 25%, увеличение производительности на 15%.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-systemic" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Системный подход</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные принципы:</strong></p>
+                <ul>
+                    <li>Целостность — система больше суммы частей</li>
+                    <li>Взаимосвязь — изменение одного элемента влияет на другие</li>
+                    <li>Открытость — система взаимодействует со средой</li>
+                    <li>Обратная связь — система адаптируется на основе результатов</li>
+                </ul>
+                <p><strong>Бизнес-кейс:</strong></p>
+                <p>При реорганизации производственного отдела компания учла влияние на отделы продаж, логистики и обслуживания клиентов. Системный анализ позволил избежать сбоев и повысить общую эффективность на 20%.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-process" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Процессный подход</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные принципы:</strong></p>
+                <ul>
+                    <li>Планирование — определение целей и путей их достижения</li>
+                    <li>Организация — создание структуры и распределение ресурсов</li>
+                    <li>Мотивация — стимулирование деятельности сотрудников</li>
+                    <li>Контроль — проверка выполнения и корректировка</li>
+                </ul>
+                <p><strong>Бизнес-кейс:</strong></p>
+                <p>Внедрение процессного подхода в управлении проектами позволило сократить сроки выполнения на 30%, повысить качество на 25% и улучшить координацию между отделами.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-situational" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Ситуационный подход</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные принципы:</strong></p>
+                <ul>
+                    <li>Анализ ситуации перед принятием решений</li>
+                    <li>Адаптация методов к конкретным условиям</li>
+                    <li>Гибкость в управлении</li>
+                    <li>Учет контекста и специфики</li>
+                </ul>
+                <p><strong>Бизнес-кейс:</strong></p>
+                <p>В кризисной ситуации компания перешла от демократического стиля управления к более директивному, что позволило быстро принимать решения и стабилизировать положение. После стабилизации вернулись к прежнему стилю.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-approaches-principles.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,893 @@
+/* ============================================
+   СТИЛИ ДЛЯ ГЛАВНОЙ СТРАНИЦЫ
+   ============================================ */
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: -80px;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.3;
+    filter: brightness(0.5);
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 1;
+    animation: fadeInUp 1s ease;
+}
+
+.hero-title {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+    letter-spacing: 4px;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--color-text-light);
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+/* ============================================
+   КАРТА ЗНАНИЙ
+   ============================================ */
+
+.knowledge-map-section {
+    padding: 4rem 2rem;
+    min-height: 100vh;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+}
+
+.section-description {
+    text-align: center;
+    color: var(--color-text-gray);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.knowledge-map-container {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    min-height: 600px;
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.knowledge-map-svg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.knowledge-nodes {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+.knowledge-node {
+    position: absolute;
+    width: 180px;
+    padding: 1.5rem;
+    background: var(--color-dark);
+    border: 2px solid var(--color-gold);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.knowledge-node:hover {
+    transform: scale(1.1) translateY(-5px);
+    border-color: var(--color-gold-light);
+    box-shadow: 0 8px 40px rgba(255, 215, 0, 0.6);
+    z-index: 100;
+}
+
+.knowledge-node.active {
+    border-color: var(--color-gold-light);
+    background: rgba(255, 215, 0, 0.1);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+}
+
+.knowledge-node-title {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.knowledge-node-description {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    line-height: 1.4;
+    opacity: 0.8;
+}
+
+.knowledge-node-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--color-gold-dark);
+    text-decoration: underline;
+}
+
+/* Связи между узлами */
+.connection-line {
+    stroke: var(--color-gold);
+    stroke-width: 2;
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+}
+
+.connection-line.active {
+    opacity: 0.8;
+    stroke-width: 3;
+}
+
+/* ============================================
+   СЕТКА ТЕМАТИЧЕСКИХ РАЗДЕЛОВ
+   ============================================ */
+
+.topics-grid-section {
+    padding: 4rem 2rem;
+    background: var(--color-charcoal);
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.topic-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+}
+
+.topic-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--color-gold);
+    box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+    background: rgba(255, 215, 0, 0.05);
+}
+
+.topic-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.topic-card:hover .topic-icon {
+    filter: grayscale(0%);
+}
+
+.topic-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-gold);
+}
+
+.topic-card p {
+    color: var(--color-text-gray);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   СТАТИСТИКА
+   ============================================ */
+
+.stats-section {
+    padding: 4rem 2rem;
+    background: var(--color-dark);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.stat-card {
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--color-gold);
+    box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+}
+
+.stat-number {
+    font-family: var(--font-serif);
+    font-size: 4rem;
+    color: var(--color-gold);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 1.2rem;
+    color: var(--color-text-light);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.stat-description {
+    font-size: 0.9rem;
+    color: var(--color-text-gray);
+    line-height: 1.6;
+}
+
+/* ============================================
+   ОСОБЕННОСТИ
+   ============================================ */
+
+.features-section {
+    padding: 4rem 2rem;
+    background: var(--color-charcoal);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.feature-item {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+}
+
+.feature-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.feature-item:hover .feature-icon {
+    filter: grayscale(0%);
+}
+
+.feature-item h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.feature-item p {
+    color: var(--color-text-light);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* ============================================
+   ПУТЬ ОБУЧЕНИЯ
+   ============================================ */
+
+.learning-path-section {
+    padding: 4rem 2rem;
+    background: var(--color-dark);
+}
+
+.path-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 3rem;
+    position: relative;
+    padding-left: 3rem;
+}
+
+.path-container::before {
+    content: '';
+    position: absolute;
+    left: 1.5rem;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--color-gold), var(--color-gold-dark));
+}
+
+.path-step {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    position: relative;
+    animation: fadeInUp 0.6s ease;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: var(--color-gold);
+    color: var(--color-black);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.step-content {
+    flex: 1;
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.path-step:hover .step-content {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.2);
+}
+
+.step-content h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.step-content p {
+    color: var(--color-text-light);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.btn-small {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+.topic-meta {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    color: var(--color-text-gray);
+}
+
+.topic-card p {
+    margin-bottom: 1rem;
+    min-height: 80px;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ - ПЛАНШЕТЫ
+   ============================================ */
+
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 4rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.3rem;
+    }
+    
+    .knowledge-map-section {
+        padding: 3rem 1.5rem;
+    }
+    
+    .knowledge-map-container {
+        height: 70vh;
+        min-height: 500px;
+    }
+    
+    .knowledge-node {
+        width: 160px;
+        padding: 1.25rem;
+    }
+    
+    .knowledge-node-title {
+        font-size: 1rem;
+    }
+    
+    .knowledge-node-description {
+        font-size: 0.8rem;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ - МОБИЛЬНЫЕ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: 70vh;
+        min-height: 500px;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+        padding: 0 1rem;
+    }
+    
+    .knowledge-map-section {
+        padding: 2rem 1rem;
+        min-height: auto;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .section-description {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+        padding: 0 0.5rem;
+    }
+    
+    /* Мобильная версия карты знаний - вертикальный список */
+    .knowledge-map-container {
+        height: auto;
+        min-height: auto;
+        background: transparent;
+        border: none;
+        padding: 0;
+    }
+    
+    .knowledge-map-svg {
+        display: none; /* Скрываем SVG связи на мобильных */
+    }
+    
+    .knowledge-nodes {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+    
+    .knowledge-node {
+        position: relative !important;
+        width: 100% !important;
+        left: 0 !important;
+        top: 0 !important;
+        transform: none !important;
+        padding: 1.75rem;
+        background: var(--color-dark);
+        border: 2px solid var(--color-gold);
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+    
+    .knowledge-node:hover,
+    .knowledge-node:active {
+        transform: translateX(5px) !important;
+        border-color: var(--color-gold-light);
+        box-shadow: 0 6px 30px rgba(255, 215, 0, 0.4);
+        background: rgba(255, 215, 0, 0.05);
+    }
+    
+    .knowledge-node.active {
+        border-color: var(--color-gold-light);
+        background: rgba(255, 215, 0, 0.1);
+        box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+    }
+    
+    .knowledge-node-title {
+        font-size: 1.3rem;
+        margin-bottom: 0.75rem;
+        width: 100%;
+    }
+    
+    .knowledge-node-description {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+        opacity: 0.9;
+        width: 100%;
+    }
+    
+    .knowledge-node-link {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+        background: rgba(255, 215, 0, 0.1);
+        border: 1px solid var(--color-gold);
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        margin-top: auto;
+        align-self: flex-start;
+    }
+    
+    .knowledge-node-link:hover {
+        background: var(--color-gold);
+        color: var(--color-black);
+    }
+    
+    .topics-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .topic-card {
+        padding: 2rem;
+    }
+    
+    .topic-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .topic-card p {
+        font-size: 0.9rem;
+    }
+    
+    .stats-section,
+    .features-section,
+    .learning-path-section,
+    .topics-grid-section {
+        padding: 2.5rem 1rem;
+    }
+    
+    .stats-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .stat-card,
+    .feature-item {
+        padding: 2rem;
+    }
+    
+    .stat-number {
+        font-size: 3rem;
+    }
+    
+    .stat-label {
+        font-size: 1.1rem;
+    }
+    
+    .stat-description {
+        font-size: 0.85rem;
+    }
+    
+    .feature-icon {
+        font-size: 2.5rem;
+    }
+    
+    .feature-item h3 {
+        font-size: 1.3rem;
+    }
+    
+    .feature-item p {
+        font-size: 0.95rem;
+    }
+    
+    .path-container {
+        padding-left: 2rem;
+        gap: 1.5rem;
+    }
+    
+    .path-container::before {
+        left: 1rem;
+    }
+    
+    .path-step {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+        position: absolute;
+        left: -1.5rem;
+    }
+    
+    .step-content {
+        padding: 1.5rem;
+        margin-left: 1.5rem;
+    }
+    
+    .step-content h3 {
+        font-size: 1.3rem;
+    }
+    
+    .step-content p {
+        font-size: 0.95rem;
+    }
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ - МАЛЕНЬКИЕ МОБИЛЬНЫЕ
+   ============================================ */
+
+@media (max-width: 480px) {
+    .hero-section {
+        height: 60vh;
+        min-height: 400px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        letter-spacing: 1px;
+        padding: 0 1rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        padding: 0 1.5rem;
+    }
+    
+    .knowledge-map-section {
+        padding: 1.5rem 0.75rem;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-description {
+        font-size: 0.95rem;
+    }
+    
+    .knowledge-node {
+        padding: 1.5rem;
+        border-radius: 10px;
+    }
+    
+    .knowledge-node-title {
+        font-size: 1.2rem;
+    }
+    
+    .knowledge-node-description {
+        font-size: 0.9rem;
+    }
+    
+    .knowledge-node-link {
+        font-size: 0.85rem;
+        padding: 0.45rem 0.9rem;
+    }
+    
+    .stats-section,
+    .features-section,
+    .learning-path-section,
+    .topics-grid-section {
+        padding: 2rem 0.75rem;
+    }
+    
+    .stat-card,
+    .feature-item,
+    .topic-card {
+        padding: 1.5rem;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .stat-label {
+        font-size: 1rem;
+    }
+    
+    .stat-description {
+        font-size: 0.8rem;
+    }
+    
+    .feature-icon {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .feature-item h3 {
+        font-size: 1.2rem;
+    }
+    
+    .feature-item p {
+        font-size: 0.9rem;
+    }
+    
+    .topic-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .topic-card p {
+        font-size: 0.85rem;
+    }
+    
+    .topic-icon {
+        font-size: 2.5rem;
+    }
+    
+    .path-container {
+        padding-left: 1.5rem;
+        gap: 1.25rem;
+    }
+    
+    .path-container::before {
+        left: 0.75rem;
+    }
+    
+    .step-number {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+        left: -1.25rem;
+    }
+    
+    .step-content {
+        padding: 1.25rem;
+        margin-left: 1rem;
+    }
+    
+    .step-content h3 {
+        font-size: 1.2rem;
+    }
+    
+    .step-content p {
+        font-size: 0.9rem;
+    }
+    
+    .btn-small {
+        padding: 0.5rem 1.25rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ - ОЧЕНЬ МАЛЕНЬКИЕ ЭКРАНЫ
+   ============================================ */
+
+@media (max-width: 320px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .knowledge-node {
+        padding: 1.25rem;
+    }
+    
+    .knowledge-node-title {
+        font-size: 1.1rem;
+    }
+    
+    .knowledge-node-description {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================
+   ЛАНДШАФТНАЯ ОРИЕНТАЦИЯ МОБИЛЬНЫХ
+   ============================================ */
+
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero-section {
+        height: 100vh;
+        min-height: 500px;
+    }
+    
+    .knowledge-map-container {
+        min-height: 400px;
+    }
+    
+    .knowledge-node {
+        padding: 1.5rem;
+    }
+}
+
+/* ============================================
+   БОЛЬШИЕ ЭКРАНЫ
+   ============================================ */
+
+@media (min-width: 1400px) {
+    .knowledge-map-container {
+        height: 85vh;
+        min-height: 700px;
+    }
+    
+    .knowledge-node {
+        width: 200px;
+        padding: 2rem;
+    }
+    
+    .knowledge-node-title {
+        font-size: 1.2rem;
+    }
+    
+    .knowledge-node-description {
+        font-size: 0.9rem;
+    }
+}
+

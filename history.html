@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История развития менеджмента | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-history.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="approaches-principles.html">Подходы</a></li>
+                <li><a href="methods.html">Методы</a></li>
+                <li><a href="functions.html">Функции</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>История развития менеджмента</h1>
+                <p class="page-subtitle">Эволюция управленческой мысли и школы менеджмента</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-text">
+                    <p>История менеджмента насчитывает более ста лет развития управленческой мысли. От научного управления Тейлора до современных концепций стратегического менеджмента — каждая школа внесла свой вклад в формирование современного понимания управления организациями.</p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?vintage,business,abstract,dark" alt="История менеджмента">
+                </div>
+            </section>
+
+            <section class="timeline-section">
+                <h2>Хронологическая лента развития</h2>
+                <div class="timeline-container" id="timelineContainer">
+                    <!-- Timeline будет создан через JavaScript -->
+                </div>
+            </section>
+
+            <section class="schools-section">
+                <h2>Основные школы менеджмента</h2>
+                <div class="schools-grid">
+                    <div class="school-card">
+                        <div class="school-image">
+                            <img src="https://source.unsplash.com/400x300/?portrait,abstract,man,vintage,1900" alt="Научная школа">
+                        </div>
+                        <h3>Научная школа (1880-1920)</h3>
+                        <p>Основатель: Фредерик Тейлор. Фокус на научном анализе труда и оптимизации производственных процессов.</p>
+                        <button class="btn" data-modal="modal-scientific">Подробнее</button>
+                    </div>
+
+                    <div class="school-card">
+                        <div class="school-image">
+                            <img src="https://source.unsplash.com/400x300/?portrait,abstract,man,vintage,1920" alt="Административная школа">
+                        </div>
+                        <h3>Административная школа (1920-1950)</h3>
+                        <p>Основатель: Анри Файоль. Универсальные принципы управления и функции менеджмента.</p>
+                        <button class="btn" data-modal="modal-administrative">Подробнее</button>
+                    </div>
+
+                    <div class="school-card">
+                        <div class="school-image">
+                            <img src="https://source.unsplash.com/400x300/?portrait,abstract,man,vintage,1930" alt="Школа человеческих отношений">
+                        </div>
+                        <h3>Школа человеческих отношений (1930-1960)</h3>
+                        <p>Основатели: Элтон Мэйо, Мэри Паркер Фоллетт. Важность социальных факторов и мотивации.</p>
+                        <button class="btn" data-modal="modal-human">Подробнее</button>
+                    </div>
+
+                    <div class="school-card">
+                        <div class="school-image">
+                            <img src="https://source.unsplash.com/400x300/?abstract,business,modern,1970" alt="Системный подход">
+                        </div>
+                        <h3>Системный подход (1960-1980)</h3>
+                        <p>Организация как открытая система, взаимодействующая со средой. Взаимосвязь всех элементов.</p>
+                        <button class="btn" data-modal="modal-systemic">Подробнее</button>
+                    </div>
+
+                    <div class="school-card">
+                        <div class="school-image">
+                            <img src="https://source.unsplash.com/400x300/?abstract,business,modern,1990" alt="Стратегический менеджмент">
+                        </div>
+                        <h3>Стратегический менеджмент (1980-настоящее время)</h3>
+                        <p>Долгосрочное планирование, конкурентные преимущества, инновации и адаптация к изменениям.</p>
+                        <button class="btn" data-modal="modal-strategic">Подробнее</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-scientific" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Научная школа менеджмента</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные принципы (Ф. Тейлор):</strong></p>
+                <ul>
+                    <li>Научный отбор и обучение работников</li>
+                    <li>Разделение труда на простые операции</li>
+                    <li>Нормирование времени выполнения операций</li>
+                    <li>Дифференциальная система оплаты труда</li>
+                    <li>Разделение планирования и исполнения</li>
+                </ul>
+                <p><strong>Вклад:</strong> Повышение производительности труда, стандартизация процессов, научный подход к управлению.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-administrative" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Административная школа</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>14 принципов управления (А. Файоль):</strong></p>
+                <ul>
+                    <li>Разделение труда</li>
+                    <li>Власть и ответственность</li>
+                    <li>Дисциплина</li>
+                    <li>Единоначалие</li>
+                    <li>Единство направления</li>
+                    <li>Подчиненность личных интересов общим</li>
+                    <li>Вознаграждение персонала</li>
+                    <li>Централизация</li>
+                    <li>Скалярная цепь</li>
+                    <li>Порядок</li>
+                    <li>Справедливость</li>
+                    <li>Стабильность рабочего места</li>
+                    <li>Инициатива</li>
+                    <li>Корпоративный дух</li>
+                </ul>
+                <p><strong>Функции менеджмента:</strong> Планирование, Организация, Распорядительство, Координация, Контроль.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-human" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Школа человеческих отношений</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные идеи:</strong></p>
+                <ul>
+                    <li>Человек — социальное существо, мотивируемое не только деньгами</li>
+                    <li>Важность неформальных групп и отношений</li>
+                    <li>Роль лидерства и коммуникаций</li>
+                    <li>Участие работников в принятии решений</li>
+                    <li>Учет психологических факторов</li>
+                </ul>
+                <p><strong>Эксперименты Хоторна (Э. Мэйо):</strong> Показали, что внимание к работникам и улучшение условий труда повышают производительность независимо от физических изменений.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-systemic" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Системный подход</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Основные концепции:</strong></p>
+                <ul>
+                    <li>Организация как открытая система</li>
+                    <li>Взаимосвязь всех элементов системы</li>
+                    <li>Взаимодействие с внешней средой</li>
+                    <li>Обратная связь и адаптация</li>
+                    <li>Целостность и синергия</li>
+                </ul>
+                <p><strong>Применение:</strong> Анализ организации как целостной системы, учет влияния внешней среды, системное мышление в управлении.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-strategic" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Стратегический менеджмент</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Ключевые концепции:</strong></p>
+                <ul>
+                    <li>Долгосрочное планирование и видение</li>
+                    <li>Анализ конкурентной среды (PEST, SWOT)</li>
+                    <li>Построение конкурентных преимуществ</li>
+                    <li>Стратегические альянсы и партнерства</li>
+                    <li>Инновации и цифровая трансформация</li>
+                    <li>Управление изменениями</li>
+                </ul>
+                <p><strong>Современные тренды:</strong> Agile-менеджмент, бережливое производство, устойчивое развитие, социальная ответственность бизнеса.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-comparison" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Сравнительная таблица школ менеджмента</h2>
+            </div>
+            <div class="modal-body">
+                <div class="comparison-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Школа</th>
+                                <th>Период</th>
+                                <th>Фокус</th>
+                                <th>Основной вклад</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Научная</td>
+                                <td>1880-1920</td>
+                                <td>Производство</td>
+                                <td>Нормирование, стандартизация</td>
+                            </tr>
+                            <tr>
+                                <td>Административная</td>
+                                <td>1920-1950</td>
+                                <td>Организация</td>
+                                <td>Принципы и функции управления</td>
+                            </tr>
+                            <tr>
+                                <td>Человеческих отношений</td>
+                                <td>1930-1960</td>
+                                <td>Люди</td>
+                                <td>Мотивация, коммуникации</td>
+                            </tr>
+                            <tr>
+                                <td>Системная</td>
+                                <td>1960-1980</td>
+                                <td>Система</td>
+                                <td>Целостный подход, среда</td>
+                            </tr>
+                            <tr>
+                                <td>Стратегическая</td>
+                                <td>1980-н.в.</td>
+                                <td>Стратегия</td>
+                                <td>Долгосрочное планирование</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-history.js"></script>
+</body>
+</html>
+

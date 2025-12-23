@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Методы менеджмента | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-methods.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="approaches-principles.html">Подходы</a></li>
+                <li><a href="functions.html">Функции</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>Методы менеджмента</h1>
+                <p class="page-subtitle">Инструменты и техники управления организацией</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-text">
+                    <p>Методы менеджмента — это способы и приемы воздействия на объект управления для достижения поставленных целей. Выбор методов зависит от конкретной ситуации, целей организации и характеристик управляемой системы.</p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?abstract,tools,business,gold" alt="Методы менеджмента">
+                </div>
+            </section>
+
+            <section class="matrix-section">
+                <h2>Интерактивная матрица методов</h2>
+                <p class="section-intro">Кликните на ячейку матрицы, чтобы увидеть подробный список методов</p>
+                
+                <div class="methods-matrix" id="methodsMatrix">
+                    <!-- Матрица будет создана через JavaScript -->
+                </div>
+            </section>
+
+            <section class="methods-categories-section">
+                <h2>Классификация методов менеджмента</h2>
+                
+                <div class="categories-grid">
+                    <article class="category-card">
+                        <h3>Экономические методы</h3>
+                        <p>Воздействие через экономические интересы: ценообразование, финансирование, кредитование, экономическое стимулирование.</p>
+                        <ul>
+                            <li>Планирование экономических показателей</li>
+                            <li>Хозрасчет</li>
+                            <li>Ценообразование</li>
+                            <li>Система оплаты труда</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-economic">Подробнее</button>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Организационно-распорядительные методы</h3>
+                        <p>Прямое административное воздействие через приказы, распоряжения, инструкции и нормы.</p>
+                        <ul>
+                            <li>Организационное регламентирование</li>
+                            <li>Нормирование</li>
+                            <li>Распорядительное воздействие</li>
+                            <li>Дисциплинарная ответственность</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-organizational">Подробнее</button>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Социально-психологические методы</h3>
+                        <p>Воздействие на социально-психологические отношения в коллективе: мотивация, лидерство, коммуникации.</p>
+                        <ul>
+                            <li>Социальное планирование</li>
+                            <li>Моральное стимулирование</li>
+                            <li>Психологическое воздействие</li>
+                            <li>Управление конфликтами</li>
+                        </ul>
+                        <button class="btn" data-modal="modal-social">Подробнее</button>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-economic" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Экономические методы менеджмента</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Принципы:</strong></p>
+                <ul>
+                    <li>Материальная заинтересованность</li>
+                    <li>Экономическая ответственность</li>
+                    <li>Хозрасчет</li>
+                    <li>Конкуренция</li>
+                </ul>
+                <p><strong>Инструменты:</strong></p>
+                <ul>
+                    <li>Планирование бюджета и финансов</li>
+                    <li>Система премирования и бонусов</li>
+                    <li>Ценообразование и маржинальность</li>
+                    <li>Инвестиционное планирование</li>
+                    <li>Кредитование и финансирование</li>
+                </ul>
+                <p><strong>Примеры применения:</strong></p>
+                <p>Внедрение системы KPI с привязкой к премиям увеличило производительность на 25%. Использование бюджетирования позволило сократить затраты на 15% при сохранении качества.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-organizational" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Организационно-распорядительные методы</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды:</strong></p>
+                <ul>
+                    <li><strong>Организационное регламентирование</strong> — уставы, положения, инструкции</li>
+                    <li><strong>Нормирование</strong> — нормы времени, выработки, обслуживания</li>
+                    <li><strong>Распорядительное воздействие</strong> — приказы, распоряжения, указания</li>
+                    <li><strong>Дисциплинарная ответственность</strong> — меры воздействия за нарушения</li>
+                </ul>
+                <p><strong>Применение:</strong></p>
+                <p>Четкие должностные инструкции и регламенты процессов снизили количество ошибок на 40%. Система нормирования позволила оптимизировать загрузку персонала.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-social" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Социально-психологические методы</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Направления:</strong></p>
+                <ul>
+                    <li>Формирование благоприятного климата</li>
+                    <li>Мотивация и стимулирование</li>
+                    <li>Развитие лидерских качеств</li>
+                    <li>Управление конфликтами</li>
+                    <li>Командообразование</li>
+                </ul>
+                <p><strong>Техники:</strong></p>
+                <ul>
+                    <li>Психологическое тестирование</li>
+                    <li>Тренинги и развитие</li>
+                    <li>Корпоративная культура</li>
+                    <li>Социальные программы</li>
+                </ul>
+                <p><strong>Результаты:</strong></p>
+                <p>Программа развития корпоративной культуры повысила лояльность сотрудников на 35%, снизила текучесть кадров на 20%.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-method-detail" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2 id="methodDetailTitle">Детальный разбор метода</h2>
+            </div>
+            <div class="modal-body" id="methodDetailBody">
+                <!-- Содержимое будет заполнено через JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-methods.js"></script>
+</body>
+</html>
+

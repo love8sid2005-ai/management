@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Предприятия. Организационно-правовые формы | Инвестиционный консалтинг</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-common.css">
+    <link rel="stylesheet" href="style-enterprise.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo"><a href="index.html">МЕНЕДЖМЕНТ</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="management-concepts.html">Понятия</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="approaches-principles.html">Подходы</a></li>
+                <li><a href="functions.html">Функции</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>Предприятия. Организационно-правовые формы</h1>
+                <p class="page-subtitle">Выбор оптимальной формы организации бизнеса</p>
+            </header>
+
+            <section class="intro-section">
+                <div class="intro-text">
+                    <p>Организационно-правовая форма (ОПФ) определяет правовой статус организации, права и обязанности учредителей, порядок управления и ответственность. Выбор ОПФ влияет на налогообложение, возможности привлечения инвестиций и масштабирования бизнеса.</p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://source.unsplash.com/800x400/?abstract,business,organization,gold" alt="Организационно-правовые формы">
+                </div>
+            </section>
+
+            <section class="determinator-section">
+                <h2>Интерактивный определитель формы</h2>
+                <p class="section-intro">Ответьте на вопросы, чтобы найти подходящую организационно-правовую форму</p>
+                
+                <div class="determinator-container" id="determinatorContainer">
+                    <div class="question-step" id="questionStep">
+                        <!-- Вопросы будут созданы через JavaScript -->
+                    </div>
+                    
+                    <div class="determinator-result" id="determinatorResult" style="display: none;">
+                        <!-- Результат будет показан после ответов -->
+                    </div>
+                    
+                    <div class="determinator-controls">
+                        <button class="btn" id="startDeterminator">Начать определение</button>
+                        <button class="btn btn-secondary" id="resetDeterminator" style="display: none;">Начать заново</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="opf-categories-section">
+                <h2>Классификация организационно-правовых форм</h2>
+                
+                <div class="opf-tabs">
+                    <button class="opf-tab active" data-tab="commercial">Коммерческие</button>
+                    <button class="opf-tab" data-tab="noncommercial">Некоммерческие</button>
+                </div>
+
+                <div class="opf-content">
+                    <div class="opf-tab-content active" id="commercial">
+                        <div class="opf-grid">
+                            <article class="opf-card">
+                                <h3>Общество с ограниченной ответственностью (ООО)</h3>
+                                <p>Наиболее популярная форма для малого и среднего бизнеса. Учредители несут ответственность в пределах своих вкладов.</p>
+                                <ul>
+                                    <li>Минимальный уставный капитал: 10 000 руб.</li>
+                                    <li>Количество учредителей: 1-50</li>
+                                    <li>Ответственность: ограничена вкладом</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-ooo">Подробнее</button>
+                            </article>
+
+                            <article class="opf-card">
+                                <h3>Акционерное общество (АО)</h3>
+                                <p>Подходит для крупного бизнеса, привлечения инвестиций через выпуск акций.</p>
+                                <ul>
+                                    <li>Минимальный уставный капитал: от 100 000 руб. (ПАО)</li>
+                                    <li>Количество акционеров: не ограничено</li>
+                                    <li>Ответственность: ограничена стоимостью акций</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-ao">Подробнее</button>
+                            </article>
+
+                            <article class="opf-card">
+                                <h3>Индивидуальный предприниматель (ИП)</h3>
+                                <p>Самая простая форма для ведения бизнеса одним лицом.</p>
+                                <ul>
+                                    <li>Регистрация: упрощенная</li>
+                                    <li>Ответственность: полная, всем имуществом</li>
+                                    <li>Налогообложение: упрощенное</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-ip">Подробнее</button>
+                            </article>
+
+                            <article class="opf-card">
+                                <h3>Товарищество</h3>
+                                <p>Объединение лиц для ведения совместной предпринимательской деятельности.</p>
+                                <ul>
+                                    <li>Виды: полное и на вере</li>
+                                    <li>Ответственность: солидарная</li>
+                                    <li>Управление: совместное</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-partnership">Подробнее</button>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="opf-tab-content" id="noncommercial">
+                        <div class="opf-grid">
+                            <article class="opf-card">
+                                <h3>Некоммерческая организация (НКО)</h3>
+                                <p>Организации, не имеющие извлечение прибыли в качестве основной цели.</p>
+                                <ul>
+                                    <li>Цель: общественно полезная деятельность</li>
+                                    <li>Прибыль: не распределяется между участниками</li>
+                                    <li>Налогообложение: льготное</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-nko">Подробнее</button>
+                            </article>
+
+                            <article class="opf-card">
+                                <h3>Фонд</h3>
+                                <p>Некоммерческая организация без членства, созданная для достижения общественно полезных целей.</p>
+                                <ul>
+                                    <li>Источник средств: пожертвования</li>
+                                    <li>Управление: попечительский совет</li>
+                                    <li>Цель: благотворительность, образование, наука</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-fund">Подробнее</button>
+                            </article>
+
+                            <article class="opf-card">
+                                <h3>Ассоциация (Союз)</h3>
+                                <p>Объединение юридических лиц для координации деятельности и защиты интересов.</p>
+                                <ul>
+                                    <li>Членство: юридические лица</li>
+                                    <li>Цель: координация и защита интересов</li>
+                                    <li>Ответственность: ограничена взносами</li>
+                                </ul>
+                                <button class="btn" data-modal="modal-association">Подробнее</button>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Инвестиционный консалтинг. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="modal-comparison" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Сравнительная таблица ОПФ</h2>
+            </div>
+            <div class="modal-body">
+                <div class="comparison-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ОПФ</th>
+                                <th>Уставный капитал</th>
+                                <th>Ответственность</th>
+                                <th>Управление</th>
+                                <th>Налогообложение</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ИП</td>
+                                <td>Не требуется</td>
+                                <td>Полная</td>
+                                <td>Единоличное</td>
+                                <td>Упрощенное</td>
+                            </tr>
+                            <tr>
+                                <td>ООО</td>
+                                <td>От 10 000 руб.</td>
+                                <td>Ограничена вкладом</td>
+                                <td>Общее собрание</td>
+                                <td>Общее или упрощенное</td>
+                            </tr>
+                            <tr>
+                                <td>АО</td>
+                                <td>От 100 000 руб.</td>
+                                <td>Ограничена акциями</td>
+                                <td>Совет директоров</td>
+                                <td>Общее</td>
+                            </tr>
+                            <tr>
+                                <td>Товарищество</td>
+                                <td>Не установлен</td>
+                                <td>Солидарная</td>
+                                <td>Совместное</td>
+                                <td>Общее</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-ooo" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Общество с ограниченной ответственностью (ООО)</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Преимущества:</strong></p>
+                <ul>
+                    <li>Ограниченная ответственность учредителей</li>
+                    <li>Простота регистрации и управления</li>
+                    <li>Гибкость в распределении долей</li>
+                    <li>Возможность выхода участника</li>
+                </ul>
+                <p><strong>Недостатки:</strong></p>
+                <ul>
+                    <li>Ограничения на привлечение инвестиций</li>
+                    <li>Сложности при выходе участника</li>
+                    <li>Обязательное ведение бухгалтерского учета</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-ao" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Акционерное общество (АО)</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды:</strong></p>
+                <ul>
+                    <li><strong>Публичное АО (ПАО)</strong> — акции публично размещаются</li>
+                    <li><strong>Непубличное АО (НАО)</strong> — акции распределяются среди ограниченного круга лиц</li>
+                </ul>
+                <p><strong>Преимущества:</strong></p>
+                <ul>
+                    <li>Возможность привлечения крупных инвестиций</li>
+                    <li>Ограниченная ответственность акционеров</li>
+                    <li>Ликвидность акций</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-ip" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Индивидуальный предприниматель (ИП)</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Преимущества:</strong></p>
+                <ul>
+                    <li>Простая регистрация</li>
+                    <li>Упрощенное налогообложение</li>
+                    <li>Минимальные требования к отчетности</li>
+                    <li>Свобода в распоряжении доходами</li>
+                </ul>
+                <p><strong>Недостатки:</strong></p>
+                <ul>
+                    <li>Полная ответственность всем имуществом</li>
+                    <li>Ограничения на некоторые виды деятельности</li>
+                    <li>Сложности при привлечении инвестиций</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-partnership" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Товарищество</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды:</strong></p>
+                <ul>
+                    <li><strong>Полное товарищество</strong> — все участники несут солидарную ответственность</li>
+                    <li><strong>Товарищество на вере</strong> — есть вкладчики с ограниченной ответственностью</li>
+                </ul>
+                <p><strong>Особенности:</strong></p>
+                <ul>
+                    <li>Совместное ведение дел</li>
+                    <li>Распределение прибыли пропорционально вкладам</li>
+                    <li>Высокий уровень доверия между участниками</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-nko" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Некоммерческая организация</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Виды НКО:</strong></p>
+                <ul>
+                    <li>Общественные организации</li>
+                    <li>Фонды</li>
+                    <li>Ассоциации и союзы</li>
+                    <li>Учреждения</li>
+                </ul>
+                <p><strong>Особенности:</strong></p>
+                <ul>
+                    <li>Прибыль не распределяется между участниками</li>
+                    <li>Льготное налогообложение</li>
+                    <li>Ограничения на коммерческую деятельность</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-fund" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Фонд</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Характеристики:</strong></p>
+                <ul>
+                    <li>Нет членства</li>
+                    <li>Управление попечительским советом</li>
+                    <li>Источник средств — пожертвования</li>
+                    <li>Цели: благотворительность, образование, наука, культура</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-association" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2>Ассоциация (Союз)</h2>
+            </div>
+            <div class="modal-body">
+                <p><strong>Характеристики:</strong></p>
+                <ul>
+                    <li>Объединение юридических лиц</li>
+                    <li>Цель: координация деятельности, защита интересов</li>
+                    <li>Ответственность ограничена взносами</li>
+                    <li>Может заниматься предпринимательской деятельностью</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script-enterprise.js"></script>
+</body>
+</html>
+

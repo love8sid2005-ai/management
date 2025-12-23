@@ -1,0 +1,358 @@
+/* ============================================
+   СТИЛИ ДЛЯ СТРАНИЦЫ ФУНКЦИЙ
+   ============================================ */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-text-gray);
+    margin-top: 1rem;
+    font-weight: 300;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+/* ============================================
+   ЦИКЛ МЕНЕДЖМЕНТА
+   ============================================ */
+
+.cycle-section {
+    margin-bottom: 4rem;
+    padding: 3rem 0;
+}
+
+.section-intro {
+    text-align: center;
+    color: var(--color-text-gray);
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.cycle-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 600px;
+    margin: 3rem auto;
+    background: var(--color-charcoal);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.cycle-stage {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: var(--color-dark);
+    border: 3px solid rgba(212, 175, 55, 0.5);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: all 0.6s ease;
+    cursor: pointer;
+}
+
+.cycle-stage.active {
+    border-color: var(--color-gold);
+    background: rgba(255, 215, 0, 0.15);
+    transform: scale(1.15);
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
+    z-index: 10;
+}
+
+.cycle-stage.completed {
+    border-color: var(--color-gold-dark);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+/* Позиционирование этапов цикла */
+.cycle-plan {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.cycle-plan.active {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.cycle-do {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+.cycle-do.active {
+    transform: translateY(-50%) scale(1.15);
+}
+
+.cycle-check {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.cycle-check.active {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.cycle-act {
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+.cycle-act.active {
+    transform: translateY(-50%) scale(1.15);
+}
+
+.stage-icon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.cycle-stage.active .stage-icon {
+    filter: grayscale(0%);
+}
+
+.stage-title {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.stage-description {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    padding: 0 1rem;
+    line-height: 1.4;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cycle-stage.active .stage-description {
+    color: var(--color-gold-light);
+    font-weight: 600;
+}
+
+/* Стрелки цикла */
+.cycle-arrow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.cycle-arrow path {
+    stroke: rgba(212, 175, 55, 0.5);
+    stroke-width: 3;
+    fill: none;
+    stroke-dasharray: 10, 5;
+    animation: arrowFlow 2s linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.cycle-arrow path.active {
+    opacity: 1;
+    stroke: var(--color-gold);
+    stroke-width: 4;
+}
+
+@keyframes arrowFlow {
+    0% {
+        stroke-dashoffset: 0;
+    }
+    100% {
+        stroke-dashoffset: -15;
+    }
+}
+
+/* Управление циклом */
+.cycle-controls {
+    text-align: center;
+    margin: 2rem 0;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.cycle-info {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--color-dark);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    margin-top: 2rem;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cycle-info p {
+    color: var(--color-text-light);
+    font-size: 1rem;
+    margin: 0;
+}
+
+.cycle-info.active {
+    border-color: var(--color-gold);
+    background: rgba(255, 215, 0, 0.05);
+}
+
+/* ============================================
+   ДЕТАЛЬНОЕ ОПИСАНИЕ ФУНКЦИЙ
+   ============================================ */
+
+.functions-detail-section {
+    margin-bottom: 4rem;
+}
+
+.functions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.function-card {
+    background: var(--color-dark);
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.function-card:hover {
+    border-color: var(--color-gold);
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+.function-card h3 {
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.function-card p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.function-tools {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(255, 215, 0, 0.05);
+    border-left: 3px solid var(--color-gold);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+.function-tools strong {
+    color: var(--color-gold);
+}
+
+/* ============================================
+   ВЗАИМОСВЯЗЬ ФУНКЦИЙ
+   ============================================ */
+
+.functions-relationship-section {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background: var(--color-dark);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.functions-relationship-section p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    color: var(--color-text-light);
+    font-size: 1.1rem;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .cycle-container {
+        height: 500px;
+        padding: 1rem;
+    }
+    
+    .cycle-stage {
+        width: 140px;
+        height: 140px;
+    }
+    
+    .stage-icon {
+        font-size: 2rem;
+    }
+    
+    .stage-title {
+        font-size: 1rem;
+    }
+    
+    .stage-description {
+        font-size: 0.75rem;
+        min-height: 30px;
+    }
+    
+    .cycle-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .functions-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
